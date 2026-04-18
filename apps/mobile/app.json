@@ -1,0 +1,11 @@
+{
+  "expo": {
+    "name": "iTube",
+    "slug": "itube",
+    "scheme": "itube",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "assetBundlePatterns": ["**/*"]
+  }
+}
